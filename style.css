@@ -1,0 +1,48 @@
+{
+    margin:0;
+    padding;0
+    box-sizing:border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+#Main {
+    background-image:url(" https://media.istockphoto.com/id/827684718/photo/raccoon-butterflyfish.jpg?s=612x612&w=0&k=20&c=ZK9gfILuVgMLqqwCST9ZsW-4WOvNoFAX047aahw7El8=");
+    background-size:cover;
+    background-position: center;
+    width: 100;
+    height:100vh;
+
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+#Main h1{
+    position: absolute;
+    text-align: center;
+    top: 30%;
+    margin: 0;
+    font-size: 40px;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#Main p{
+     position: absolute;
+    text-align: center;
+    top: 45%;
+    margin: 0;
+    font-size: 16px;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#Main button{
+     position: absolute;
+    text-align: center;
+    top: 60%;
+    font-size: 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 10px,20px;
+    border-radius: 10px;
